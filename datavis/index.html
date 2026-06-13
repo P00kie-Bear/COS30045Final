@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who Bears the Greatest Burden? – Road Crash Injuries Australia</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- D3.js -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav class="navbar">
+        <span class="nav-brand">
+            Hospitalised Road Crash Injuries · Australia
+        </span>
+
+        <ul class="nav-links">
+            <li><a href="#trends">Trends</a></li>
+            <li><a href="#demographics">Demographics</a></li>
+            <li><a href="#roadusers">Road Users</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero">
+
+        <div class="hero-tag">
+            Australia · 2011–2021
+        </div>
+
+        <h1 class="hero-title">
+            Who Bears the Greatest Burden?
+        </h1>
+
+        <p class="hero-sub">
+            Exploring trends in hospitalised road crash injuries across Australia to understand which demographic groups and road users experience the greatest burden.
+        </p>
+
+        <div class="hero-stats">
+
+            <div class="stat-card">
+                <span class="stat-num">37,410</span>
+                <span class="stat-label">
+                    Peak hospitalisations (2019)
+                </span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-num">135K+</span>
+                <span class="stat-label">
+                    Car driver injuries
+                </span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-num">17–64</span>
+                <span class="stat-label">
+                    Highest burden age groups
+                </span>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SECTION 1 ================= -->
+
+    <section class="vis-section" id="trends">
+
+        <div class="section-inner">
+
+            <div class="section-header">
+
+                <div class="step-badge">1</div>
+
+                <div>
+                    <h2 class="section-title">
+                        Trends Over Time
+                    </h2>
+
+                    <p class="section-question">
+                        Have hospitalised road crash injuries changed over time?
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="finding-box">
+                <strong>Key Finding:</strong>
+                Hospitalised injuries increased from 31,511 in 2011 to 37,410 in 2019. A decline occurred in 2020, likely reflecting reduced mobility during COVID-19 restrictions, before increasing again in 2021.
+            </div>
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    Annual hospitalised road crash injuries
+                </div>
+
+                <div id="chart-trend"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SECTION 2 ================= -->
+
+    <section class="vis-section alt-bg" id="demographics">
+
+        <div class="section-inner">
+
+            <div class="section-header">
+
+                <div class="step-badge">2</div>
+
+                <div>
+                    <h2 class="section-title">
+                        Age Group and Sex
+                    </h2>
+
+                    <p class="section-question">
+                        Which demographic groups experience the highest burden?
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="finding-box">
+                <strong>Key Finding:</strong>
+                Males experienced substantially higher hospitalisation counts than females across all age groups, particularly among young adults and middle-aged individuals.
+            </div>
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    Hospitalisations by age group and sex
+                </div>
+
+                <div class="legend-row">
+                    <span class="legend-item male">Male</span>
+                    <span class="legend-item female">Female</span>
+                </div>
+
+                <div id="chart-age-sex"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SECTION 3 ================= -->
+
+    <section class="vis-section" id="roadusers">
+
+        <div class="section-inner">
+
+            <div class="section-header">
+
+                <div class="step-badge">3</div>
+
+                <div>
+                    <h2 class="section-title">
+                        Road User Groups
+                    </h2>
+
+                    <p class="section-question">
+                        Which road users account for the greatest burden of injury?
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="finding-box">
+                <strong>Key Finding:</strong>
+                Car drivers accounted for the highest number of hospitalised injuries, while motorcyclists and pedal cyclists also represented substantial injury burdens.
+            </div>
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    Total hospitalisations by road user type
+                </div>
+
+                <div id="chart-road-users"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer" id="about">
+
+        <div class="footer-inner">
+
+            <p class="footer-title">
+                About this visualisation
+            </p>
+
+            <p class="footer-body">
+                This visualisation explores hospitalised road crash injuries in Australia between 2011 and 2021 using data published by the Bureau of Infrastructure and Transport Research Economics (BITRE). The analysis focuses on identifying trends and population groups experiencing a greater burden of injury.
+            </p>
+
+            <p class="footer-credit">
+                COS30045 Data Visualisation Project · Swinburne University of Technology
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Tooltip -->
+
+    <div class="tooltip" id="tooltip"></div>
+
+
+    <!-- D3 Scripts -->
+
+   <script src="js/trend.js"></script>
+    <script src="js/age_sex.js"></script>
+    <script src="js/roadusers.js"></script>
+
+</body>
+</html>
+```
